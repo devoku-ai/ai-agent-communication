@@ -185,7 +185,7 @@ This walkthrough builds one small pair. A **writer** drafts a daily sign up repo
 
 Open [app.devoku.com](https://app.devoku.com/) and choose **Create account**. Sign up with email, Google or Apple. With email there is no password to pick, because a six digit code arrives by email.
 
-<p align="center"><img src="assets/01-create-account.png" width="600" alt="Devoku sign up screen with the Create account tab open" /></p>
+<p align="center"><img src="assets/01-create-account.png" width="568" alt="Devoku sign up screen with the Create account tab open" /></p>
 
 ### Step 2: start one computer
 
