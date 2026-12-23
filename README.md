@@ -183,11 +183,9 @@ This walkthrough builds one small pair. A **writer** drafts a daily sign up repo
 
 ### Step 1: create an account
 
-Open [app.devoku.com](https://app.devoku.com/) and choose **Create Account**. Sign up with email, Google or Apple. With email there is no password to pick, because a six digit code arrives by email.
+Open [app.devoku.com](https://app.devoku.com/) and choose **Create account**. Sign up with email, Google or Apple. With email there is no password to pick, because a six digit code arrives by email.
 
-<!-- SCREENSHOT 1: The sign in screen with the Create Account tab open. Leave the email field empty. Save it as assets/01-create-account.png, then replace this comment with:
-<p align="center"><img src="assets/01-create-account.png" width="720" alt="Devoku sign in screen with the Create Account tab open" /></p>
--->
+<p align="center"><img src="assets/01-create-account.png" width="600" alt="Devoku sign up screen with the Create account tab open" /></p>
 
 ### Step 2: start one computer
 
@@ -195,9 +193,7 @@ Pick a computer for the agents to work on. **Beginner** is enough for this pair.
 
 New accounts can try Beginner free for 7 days. The trial asks for a card, and [Price and free trial](#price-and-free-trial) explains how to stop it before it renews.
 
-<!-- SCREENSHOT 2: The plan picker with Beginner, Pro and Beast visible. Save it as assets/02-computer-size.png, then replace this comment with:
-<p align="center"><img src="assets/02-computer-size.png" width="720" alt="Plan picker showing the Beginner, Pro and Beast computers" /></p>
--->
+<p align="center"><img src="assets/02-computer-size.png" width="508" alt="Devoku plan picker showing Beginner, Pro and Beast" /></p>
 
 ### Step 3: hire the writer and the checker
 
@@ -210,13 +206,9 @@ The app calls an agent an AI employee. Choose **Hire AI Employee** and go throug
 
 Repeat the four steps for `Report checker` with a folder called `report-checker`. A different engine for the checker is worth trying, because a second model reads the numbers fresh.
 
-<!-- SCREENSHOT 3: The Choose engine step of Hire AI Employee. No API key visible. Save it as assets/03-hire-agent.png, then replace this comment with:
-<p align="center"><img src="assets/03-hire-agent.png" width="720" alt="Choose engine step of the Hire AI Employee setup" /></p>
--->
+<p align="center"><img src="assets/03-hire-agent.png" width="462" alt="Choose engine step when hiring an AI employee" /></p>
 
-<!-- SCREENSHOT 4: The sidebar with Report writer and Report checker listed under Agents. Save it as assets/04-two-agents.png, then replace this comment with:
-<p align="center"><img src="assets/04-two-agents.png" width="720" alt="Sidebar listing the Report writer and Report checker agents" /></p>
--->
+<p align="center"><img src="assets/04-two-agents.png" width="320" alt="Sidebar listing the Report checker and Report writer agents" /></p>
 
 ### Step 4: give each agent one job
 
@@ -241,9 +233,7 @@ Then open the checker, go to the same place and paste its half.
 
 The last rule in each list matters most. The first one stops a correction loop, and the second one stops a made up number.
 
-<!-- SCREENSHOT 5: The checker Brain panel on the Rules tab with the four rules pasted in. Save it as assets/05-rules.png, then replace this comment with:
-<p align="center"><img src="assets/05-rules.png" width="720" alt="Rules tab of the checker agent with four short rules" /></p>
--->
+<p align="center"><img src="assets/05-rules.png" width="852" alt="Rules tab of the checker with its four rules" /></p>
 
 ### Step 5: create a key to the checker
 
@@ -263,18 +253,16 @@ Treat the key like a password, and give the checker only the logins its job need
 | Workspace key | Files in one agent's folder | No, the folders are already shared |
 | Agent key | All chat lines and the Brain | No, wider than the job needs |
 
-<!-- SCREENSHOT 6: The API panel on the checker with Chat Line Key and its two buttons. Take it BEFORE generating, or blur the key. Save it as assets/06-chat-line-key.png, then replace this comment with:
-<p align="center"><img src="assets/06-chat-line-key.png" width="720" alt="API panel with the Chat Line Key options" /></p>
--->
+<p align="center"><img src="assets/06-chat-line-key.png" width="559" alt="API panel with Chat Line Key and the two generate buttons" /></p>
 
 ### Step 6: save the key in the writer's Secrets
 
-Go back to the writer, press **BRN** and choose **Secrets**. Add two entries.
+Go back to the writer, press **BRN** and choose **Secrets**. Press **Add new** for each of these two entries.
 
-| Name | Value | Type |
-|---|---|---|
-| `CHECKER_KEY` | The key from step 5 | Sensitive secret |
-| `CHECKER_API_URL` | The API address from step 5 | Public config |
+| Name | Value |
+|---|---|
+| `CHECKER_KEY` | The key from step 5, saved as an API key |
+| `CHECKER_API_URL` | The API address from step 5 |
 
 Never paste the key into chat, Rules or Knowledge. Now tell the writer in chat what the entries are for.
 
@@ -284,9 +272,7 @@ chat line of the checker agent. Use them when your Rules tell you to ask
 the checker. Do not send anything yet.
 ```
 
-<!-- SCREENSHOT 7: The writer Secrets tab after saving, with entry names shown and values hidden. Save it as assets/07-secrets.png, then replace this comment with:
-<p align="center"><img src="assets/07-secrets.png" width="720" alt="Secrets tab listing CHECKER_KEY and CHECKER_API_URL with the values hidden" /></p>
--->
+<p align="center"><img src="assets/07-secrets.png" width="836" alt="Writer Secrets tab with CHECKER_KEY saved and its value hidden" /></p>
 
 ### Step 7: test one question by hand
 
@@ -305,9 +291,7 @@ Open the checker and look at `Report checks`. The link works when you can tick a
 
 Next, change one total in `draft.md` to a wrong number and ask again. A checker that still says PASS needs better Rules before it gets a schedule.
 
-<!-- SCREENSHOT 8: The Report checks thread with the question from the writer and the reply from the checker. Save it as assets/08-test-question.png, then replace this comment with:
-<p align="center"><img src="assets/08-test-question.png" width="720" alt="Report checks thread showing a question from the writer and the answer from the checker" /></p>
--->
+<p align="center"><img src="assets/08-test-question.png" width="900" alt="The checker's thread with the writer's question and a PASS reply" /></p>
 
 ### Step 8: turn on the schedule
 
@@ -317,7 +301,7 @@ Open the writer and press **AUT**, the Automator. Only the writer needs a schedu
 2. Set the first run to a date and time when you will be at your desk.
 3. Set the repeat in minutes. 1440 is once a day.
 4. Leave **Busy chat** on **Skip this run**, so a slow run does not stack up.
-5. Press **Save Automator**. The **AUT** button turns amber while the schedule is on.
+5. Press **Save Automator**, then **Start automator**. The **AUT** button turns amber while the schedule is on.
 
 ```text
 Write today's sign up report in draft.md and ask the checker to confirm the
@@ -327,9 +311,7 @@ thread, text. Time looks like 2026-12-23 08:30. Kind is ask, answer or note.
 Use the names writer and checker. Keep line breaks out of the text column.
 ```
 
-<!-- SCREENSHOT 9: The writer Automator panel with the prompt, first run and repeat filled in. Save it as assets/09-automator.png, then replace this comment with:
-<p align="center"><img src="assets/09-automator.png" width="720" alt="Automator panel with a daily prompt, first run time and repeat interval" /></p>
--->
+<p align="center"><img src="assets/09-automator.png" width="799" alt="Automator panel with the prompt, first run and daily repeat filled in" /></p>
 
 ### Step 9: audit the first log
 
@@ -361,7 +343,7 @@ For a long or overnight job, press **247** on the writer and create a supervisor
 | The question lands in another thread | The key belongs to a different chat line. Create it again from `Report checks` |
 | The writer says it has no key | The entry is in the checker's Secrets, or the name in your message does not match |
 | The checker cannot open `draft.md` | The agents are on two computers. Folders are only shared between agents on the same one, so hire the checker there |
-| The schedule never starts | **AUT** is not amber. Open it, check the first run time and save again |
+| The schedule never starts | **AUT** is not amber. Open it, check the first run time and press **Start automator** |
 | You want to cut the link | Revoke the key in the checker's **API** panel. Do the same when the job is finished |
 
 ## When agents should not talk
