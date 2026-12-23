@@ -414,6 +414,7 @@ The free trial is a Beginner computer for 7 days with 2 vCPU, 4 GB of memory, a 
 - [ai-agent-automation](https://github.com/devoku-ai/ai-agent-automation): lint scheduled job specs and plan runs and credit use.
 - [agentic-ai-governance](https://github.com/devoku-ai/agentic-ai-governance): test an agent action log against a written permission policy.
 - [autonomous-ai-agents](https://github.com/devoku-ai/autonomous-ai-agents): score how much of a task an agent really does alone.
+- [ai-agent-dashboard](https://github.com/devoku-ai/ai-agent-dashboard): find the agent that failed and chart recent runs from a CSV log.
 
 ## Contributing
 
