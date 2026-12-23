@@ -1,0 +1,22 @@
+| Time | Thread | Flag | From | To | Detail |
+|---|---|---|---|---|---|
+| 2026-12-21 07:00 | rpt-15 | late answer | writer | data | 50 min to reply |
+| 2026-12-21 08:00 | rpt-16 | unanswered | writer | checker | 90 min with no reply |
+| 2026-12-21 08:10 | rpt-17 | unknown recipient | writer | analyst | analyst never appears in the roster |
+| 2026-12-21 08:42 | rpt-18 | possible loop | checker | writer | 6 back and forth messages |
+
+| Pair | Messages |
+|---|---|
+| writer -> checker | 5 |
+| checker -> writer | 4 |
+| writer -> data | 3 |
+| data -> writer | 2 |
+| writer -> analyst | 1 |
+
+Messages read: 15
+Threads: 6
+Questions asked: 8
+Unanswered: 1
+Late answers (over 30 min): 1
+Possible loops (6 or more): 1
+Unknown recipients: 1

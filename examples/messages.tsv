@@ -1,0 +1,16 @@
+time	from	to	kind	thread	text
+2026-12-21 06:30	writer	data	ask	rpt-14	Sign ups by channel for last week?
+2026-12-21 06:34	data	writer	answer	rpt-14	Search 412, Email 187, Referral 63.
+2026-12-21 06:40	writer	checker	ask	rpt-14	Please check the totals in the draft.
+2026-12-21 06:55	checker	writer	answer	rpt-14	Totals match. One typo in table 2.
+2026-12-21 07:00	writer	data	ask	rpt-15	How many refunds were issued this week?
+2026-12-21 07:50	data	writer	answer	rpt-15	41 refunds, 6 of them partial.
+2026-12-21 08:00	writer	checker	ask	rpt-16	Is 4.2 percent the right churn figure?
+2026-12-21 08:10	writer	analyst	ask	rpt-17	Can you add a cohort chart to the report?
+2026-12-21 08:20	writer	checker	ask	rpt-18	Check the intro paragraph.
+2026-12-21 08:24	checker	writer	answer	rpt-18	Too long. Cut it to 3 sentences.
+2026-12-21 08:30	writer	checker	ask	rpt-18	Shortened. Check again.
+2026-12-21 08:33	checker	writer	answer	rpt-18	Better. The second sentence still repeats the first.
+2026-12-21 08:40	writer	checker	ask	rpt-18	Fixed. Check again.
+2026-12-21 08:42	checker	writer	answer	rpt-18	Now the figure in sentence 2 is missing a unit.
+2026-12-21 09:30	writer	data	note	rpt-19	Report saved to the shared folder.
