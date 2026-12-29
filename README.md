@@ -25,7 +25,7 @@ This repo looks at multi agent communication from the reading side. It lists the
 - [Common errors](#common-errors)
 - [Run the tests](#run-the-tests)
 - [FAQ](#faq)
-- [Price and free trial](#price-and-free-trial)
+- [Price](#price)
 
 ## Quickstart
 
@@ -191,7 +191,7 @@ Open [app.devoku.com](https://app.devoku.com/) and choose **Create account**. Si
 
 Pick a computer for the agents to work on. **Beginner** is enough for this pair. Keep both agents on the same computer, since agents that share one can open each other's folders without a key.
 
-New accounts can try Beginner free for 7 days. The trial asks for a card, and [Price and free trial](#price-and-free-trial) explains how to stop it before it renews.
+You can move up to a bigger size later and keep the same workspace. The [Price](#price) section has the current starting price.
 
 <p align="center"><img src="assets/02-computer-size.png" width="508" alt="Devoku plan picker showing Beginner, Pro and Beast" /></p>
 
@@ -400,13 +400,11 @@ Those are open protocols for agents from different vendors and for connecting ag
 **Does it cost more when agents talk to each other?**
 Yes. Each message that starts another agent's turn is one more run to pay for. On Devoku, turns are paid from credits or go on the bill of your own AI provider. One credit costs USD 1, and how much of it a turn uses depends on the length of the work. Ask for a short, fixed answer to keep turns small.
 
-## Price and free trial
+## Price
 
-Computers start at USD 39 a month, or USD 29 a month on 6 month billing, before tax, as listed on 2026-12-23. A message log like the sample is a good reason to run two or three agents on one computer, because every extra agent lowers the cost per agent. Sizes and terms are on the [pricing page](https://www.devoku.com/pricing/).
+Computers start at USD 39 a month, or USD 29 a month on 6 month billing, before tax, as listed on 2026-12-29. A message log like the sample is a good reason to run two or three agents on one computer, because every extra agent lowers the cost per agent. Sizes and terms are on the [pricing page](https://www.devoku.com/pricing/).
 
-The free trial is a Beginner computer for 7 days with 2 vCPU, 4 GB of memory, a 10 GB disk and 3 AI credits. You add a card and pay USD 0. It renews at USD 39 a month before tax unless you cancel. To stop it, open **Billing & credits** in the app and choose **Destroy computer** before the 7 days end. Download any files you want to keep first.
-
-[Start free trial](https://app.devoku.com/)
+[Create an account](https://app.devoku.com/)
 
 ## Related repositories
 
