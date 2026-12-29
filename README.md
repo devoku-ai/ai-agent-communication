@@ -413,6 +413,7 @@ Computers start at USD 39 a month, or USD 29 a month on 6 month billing, before 
 - [agentic-ai-governance](https://github.com/devoku-ai/agentic-ai-governance): test an agent action log against a written permission policy.
 - [autonomous-ai-agents](https://github.com/devoku-ai/autonomous-ai-agents): score how much of a task an agent really does alone.
 - [ai-agent-dashboard](https://github.com/devoku-ai/ai-agent-dashboard): find the agent that failed and chart recent runs from a CSV log.
+- [ai-group-chat](https://github.com/devoku-ai/ai-group-chat): let people and an agent work in one group, and find tasks in an exported chat.
 
 ## Contributing
 
